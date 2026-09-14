@@ -4,7 +4,7 @@
 
 ### a quietly opinionated macOS workflow
 
-_Nadeem Shabir · Staff Engineer at [BibliU](https://bibliu.com)_
+_Nadeem Shabir · Founding Engineer at [MyPholyo](https://mypholyo.com/)
 
 ![Neovim, kiyanwang.github.io, and two Ghostty windows tiled by AeroSpace, with SketchyBar across the top.](docs/screenshots/desktop.png)
 
@@ -195,7 +195,7 @@ Code in **JetBrains Mono**, terminals in **SauceCodePro Nerd Font**.
 <a id="about"></a>
 ## About
 
-Built and maintained by **Nadeem Shabir** — Staff Engineer at [BibliU](https://bibliu.com). Platform builder, team grower, occasional startup advisor.
+Built and maintained by **Nadeem Shabir** — Founding Engineer at [MyPholyo](https://mypholyo.com). Platform builder, team grower, occasional startup advisor.
 
 → [kiyanwang.github.io](https://kiyanwang.github.io)
 → [github.com/kiyanwang](https://github.com/kiyanwang)
