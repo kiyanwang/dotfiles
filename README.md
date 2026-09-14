@@ -4,7 +4,7 @@
 
 ### a quietly opinionated macOS workflow
 
-_Nadeem Shabir · Founding Engineer at [MyPholyo](https://mypholyo.com/)
+Nadeem Shabir · Founding Engineer at [MyPholyo](https://mypholyo.com/)
 
 ![Neovim, kiyanwang.github.io, and two Ghostty windows tiled by AeroSpace, with SketchyBar across the top.](docs/screenshots/desktop.png)
 
