@@ -183,6 +183,7 @@ def ll [dir: path = "."] { ls -a $dir | sort-by type name }
 def whatsmyip [] { http get http://ipecho.net/plain }
 
 alias clc = claude --allow-dangerously-skip-permissions --chrome
+alias away = osascript /Users/nadeemshabir/Development/kiyanwang/dotfiles/away.applescript
 alias vi = nvim
 alias vim = nvim
 alias view = nvim -R
